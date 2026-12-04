@@ -1,18 +1,48 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>VEXORA-PRO</title>
+  <title>VEXORA-PRO CAMERA</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <div class="container">
-    <h1>VEXORA-PRO</h1>
-    <p>Welcome to VEXORA-PRO</p>
-  </div>
+  <header>
+    <h2>VEXORA-PRO</h2>
+    <span>PRO CAMERA</span>
+  </header>
+
+  <main class="camera">
+    <video id="camera" autoplay playsinline></video>
+
+    <div class="camera-controls">
+      <button id="flash">⚡</button>
+      <button id="live">LIVE</button>
+      <button id="cinematic">CINEMATIC</button>
+    </div>
+
+    <div class="zoom">
+      <button>0.5x</button>
+      <button>1x</button>
+      <button>2x</button>
+      <button>4x</button>
+    </div>
+
+    <div class="bottom">
+      <button id="gallery">▧</button>
+      <button id="capture" class="shutter"></button>
+      <button id="switch">↻</button>
+    </div>
+
+    <div class="modes">
+      <button>PHOTO</button>
+      <button>VIDEO</button>
+      <button>PORTRAIT</button>
+    </div>
+  </main>
+
+  <input type="file" id="photos" accept="image/*" hidden>
 
   <script src="script.js"></script>
 </body>
