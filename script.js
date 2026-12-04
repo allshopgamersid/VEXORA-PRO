@@ -1,11 +1,5 @@
-document.addEventListener("DOMContentLoaded", function () {
+function welcome() {
+  alert("WELCOME TO VEXORA-PRO!");
+
   console.log("VEXORA-PRO berhasil dijalankan!");
-
-  const title = document.querySelector("h1");
-
-  if (title) {
-    title.addEventListener("click", function () {
-      alert("WELCOME TO VEXORA-PRO!");
-    });
-  }
-});
+}
