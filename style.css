@@ -12,19 +12,21 @@ body {
 
 .container {
   min-height: 100vh;
-  padding: 25px;
-  background: linear-gradient(135deg, #080812, #171044);
+  padding: 30px 20px;
+  background: linear-gradient(145deg, #080812, #21104a);
 }
 
 h1 {
-  color: #8b5cf6;
   text-align: center;
+  color: #a78bfa;
+  font-size: 34px;
   margin-top: 100px;
-  font-size: 36px;
+  letter-spacing: 2px;
 }
 
 p {
   text-align: center;
+  color: #ccc;
   margin-top: 15px;
-  color: #ccccdd;
+  font-size: 16px;
 }
